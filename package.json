@@ -1,6 +1,6 @@
 {
   "name": "@kubohiroya/turbowarp-scene-graph",
-  "version": "0.8.1",
+  "version": "0.8.2",
   "description": "Scene graph planning primitives for TurboWarp 3D extensions: YAML documents, validation, normalization, and deterministic call plans.",
   "author": {
     "name": "Hiroya Kubo",
